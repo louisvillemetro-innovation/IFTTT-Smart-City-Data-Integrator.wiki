@@ -1,1 +1,0 @@
-[![Office of Civic Innovation](https://cdn.rawgit.com/louisvillemetro-innovation/OPI2-Branding/master/logos/programs/smart-louisville/Metro_Seal_1_Smart_Louisville.svg)](https://ifttt.com/smartlouisville)
