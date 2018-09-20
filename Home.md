@@ -1,5 +1,5 @@
 # IFTTT Smart City Data Integrator (SCDI) Project
 
-[![Office of Civic Innovation](https://cdn.rawgit.com/louisvillemetro-innovation/OPI2-Branding/master/logos/programs/smart-louisville/Metro_Seal_1_Smart_Louisville.svg)](https://ifttt.com/smartlouisville)
-
 IFTTT Smart City Data Integrator (SCDI) Project is a new medium and digital channel for governments to deliver light touch digital services, that empower the citizen to customize their interaction with government while maintaining respect for their privacy. The IFTTT service has a tightly controlled user experience that allows us to present a consistent service to our citizens, in an era of poorly designed government app experiences. It enables us to democratize and operationalize data of all kinds to our citizens, solving a historic issue with Open Data, providing immediate and applicable value to the initiative. Louisville is the first government partner on this platform, which initiated the creation and adoption of Data Access Project by IFTTT.
+
+[![Office of Civic Innovation](https://cdn.rawgit.com/louisvillemetro-innovation/OPI2-Branding/master/logos/programs/smart-louisville/Metro_Seal_1_Smart_Louisville.svg)](https://ifttt.com/smartlouisville)
