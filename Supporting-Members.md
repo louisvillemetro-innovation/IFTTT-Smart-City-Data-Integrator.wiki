@@ -1,13 +1,13 @@
 ### US Cities
-Los Angeles, California
-Chattanooga, Tennessee
-Syracuse, New York
-Cincinnati, Ohio
-Fort Collins, Texas
+Los Angeles, California  
+Chattanooga, Tennessee  
+Syracuse, New York  
+Cincinnati, Ohio  
+Fort Collins, Texas  
 
-### US States
+### US States  
 
-### US Federal
+### US Federal  
 
 ### Other 
-Edmonton, Alberta, CA
+Edmonton, Alberta, CA  
