@@ -1,0 +1,9 @@
+
+### Initial Project Scope
+We're driving towards the ability to take an Open Data catalog file (data.json) from an Open Data portal, connect that to the IFTTT platform, and generate new applets based on Open Data files.
+
+This solves a few different problems, and creates a lot of potential for new digital services for citizens. One of the primary advantages to this approach, is it operationalizes Open Data. Historically, it has been difficult to show the utility of Open Data outside of analysis, or civic tech oriented technologists. This would encourage the publishing of Open Data by government agencies, giving it a business purpose that can fulfill citizen needs. Another advantage of this approach, is that by generating these applets, there is no front end, or user interface work outside of the initial 20 minutes configuration of the applet.
+
+For example, here in Louisville, Kentucky, we publish our restaurant inspection score data for Yelp on a daily basis to our Open Data portal at data.louisvilleky.gov. We have create an integration that feeds that data to IFTTT and would allow a citizen to subscribe to their favorite restaurant to receive a notification if this score changes (see attached screenshot). This same approach could be created for any Open Data dataset that you have already published (or are planning on). A few other use cases we plan on deploying is the ability for citizens to monitor development on a property, connect smart homes to emergency service calls (arm security systems if a public safety call is made on their street), and many, many others.
+
+We've generated quite a bit of press about the simple integrations we've already done (http://www.govtech.com/civic/Louisville-Ky-Looks-to-IFTTT-as-Future-of-Open-Data-Among-Other-Services.html), and this could provide a consistently branded application layer for citizens to connect with their governments,
