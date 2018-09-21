@@ -5,10 +5,12 @@ When:Wed, Sep 26 2018 1:00 pm (1 hour)
 Eastern Daylight Time (New York, GMT-04:00)
 
 ### Agenda
-* Where this project started & why
+* Where this project started & why this is useful
 * What the current implementation is
+* What your involvement would be
 * How we are going to evolve it from a self-hosted application to features in the IFTTT SaaS product
 * Discuss IFTTT's contribution & involvement
+* Feedback cycle
 * Next steps & expectations
 
 ### Confirmed Attendees
