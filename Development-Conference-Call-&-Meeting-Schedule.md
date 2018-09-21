@@ -8,6 +8,7 @@ Eastern Daylight Time (New York, GMT-04:00)
 * Where this project started & why
 * What the current implementation is
 * How we are going to evolve it from a self-hosted application to features in the IFTTT SaaS product
+* Discuss IFTTT's contribution & involvement
 * Next steps & expectations
 
 ### Confirmed Attendees
