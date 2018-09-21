@@ -4,6 +4,8 @@ Open Government Coalition: IFTTT Development Meeting
 When:Wed, Sep 26 2018 1:00 pm (1 hour)
 Eastern Daylight Time (New York, GMT-04:00)
 
+This is a government focused meeting, so we will be packaging up the outcomes and discussion of this meeting, and giving it to IFTTT for product creation & development. Think of this as a high level requirements gathering meeting.
+
 ### Agenda
 * Where this project started & why this is useful
 * What the current implementation is
@@ -16,5 +18,12 @@ Eastern Daylight Time (New York, GMT-04:00)
 ### Confirmed Attendees
 * Los Angeles
 * Chattanooga 
+
+### Invited People & Organizations
+Los Angeles, California  
+Chattanooga, Tennessee  
+Syracuse, New York  
+Cincinnati, Ohio  
+Fort Collins, Texas  
 
 https://meet.louisvilleky.gov/orion/meeting/meetingInfo?MeetingKey=BgAAAGmoTxtKwN8wSfmPbM6yzakYOUM7QLIwWTN7hEipOeuc-6qAO8pMRKD7wDFc-LwylZu79lzEtjHGwhuEuegRuOp0&frm=page&siteurl=meet&back=all
