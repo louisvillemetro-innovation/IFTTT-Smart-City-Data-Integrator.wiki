@@ -30,4 +30,6 @@ Code for America
 
 IFTTT is not attending this call. They support the effort and will be on future calls.
 
+### Join the Call
+
 https://meet.louisvilleky.gov/orion/meeting/meetingInfo?MeetingKey=BgAAAGmoTxtKwN8wSfmPbM6yzakYOUM7QLIwWTN7hEipOeuc-6qAO8pMRKD7wDFc-LwylZu79lzEtjHGwhuEuegRuOp0&frm=page&siteurl=meet&back=all
