@@ -1,6 +1,6 @@
 If you're interested in participating in this program, please let us know, and we'll send you a meeting invite to discuss the particulars. Please email matthew.gotth-olsen@louisvilleky.gov with your request.
 
-**Open Government Coalition: IFTTT Development Meeting  **
+**Open Government Coalition: IFTTT Development Meeting**  
 When: Wed, Sep 26 2018 1:00 pm (1 hour)  
 Eastern Daylight Time (New York, GMT-04:00)
 
