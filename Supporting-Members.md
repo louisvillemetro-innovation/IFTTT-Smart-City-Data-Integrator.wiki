@@ -13,7 +13,6 @@ Fort Collins, Texas
 ### Other 
 Edmonton, Alberta, CA  
 
-
 **Cities & Federal Agencies that have signed up to IFTTT due to Louisville's involvement:**  
 [City of Tampa](https://ifttt.com/tampa)  
 [City of Edmonton, Canada](https://ifttt.com/City_of_Edmonton)  
